@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ávila Importaciones — Importadora y logística puerta a puerta a Venezuela desde EE. UU., Panamá y China. Catálogo de tecnología, energía solar, hogar y repuestos con nacionalización incluida.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <!-- TODO(security): GitHub Pages static hosting does not permit setting custom HTTP response headers
+       such as X-Frame-Options: DENY, X-Content-Type-Options: nosniff, Strict-Transport-Security, or
+       CSP frame-ancestors 'none'. If deployed behind Cloudflare/Nginx/CDN, enforce those headers at the edge. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <title>Ávila Importaciones — Importadora &amp; Carga Directa a Venezuela</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Ir al contenido principal</a>
+
+  <!-- Barra de anuncios operativos -->
+  <div class="top-banner" role="region" aria-label="Salidas semanales">
+    <div class="container top-banner__inner">
+      <p class="top-banner__text">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <strong>Próximo zarpe marítimo Miami → La Guaira:</strong> Viernes 4:00 PM &middot;
+        <span>Salidas aéreas todos los martes y jueves hacia Caracas, Valencia y Maracaibo.</span>
+      </p>
+      <a class="top-banner__link" href="#calculadora">Calcular flete &rarr;</a>
+    </div>
+  </div>
+
+  <!-- Navegación principal -->
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Ávila Importaciones, ir al inicio">
+        <svg class="brand__logo" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#0b1f3a"/>
+          <path d="M9 28L17.5 11L23 21.5L26.5 16L31 28H9Z" fill="#f59e0b"/>
+          <path d="M8 31H32" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">Ávila Importaciones</span>
+          <span class="brand__tag">USA &middot; Panamá &middot; China &rarr; Venezuela</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Abrir menú de navegación"
+      >
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Menú principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#catalogo">Catálogo</a></li>
+          <li><a class="nav-link" href="#calculadora">Calculadora</a></li>
+          <li><a class="nav-link" href="#servicios">Cómo Funciona</a></li>
+          <li><a class="nav-link" href="#rastreo">Rastreo</a></li>
+          <li><a class="nav-link" href="#faq">Preguntas</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="quote-pill"
+          id="open-quote-drawer"
+          aria-controls="quote-drawer"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span>Cotización</span>
+          <span class="quote-pill__badge" id="quote-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="eyebrow-badge">
+            <span>Importadora Directa &amp; Consolidación Aduanal</span>
+          </div>
+          <h1 id="hero-title" class="hero__title">
+            Importamos directo a Venezuela, <span class="text-accent">sin complicaciones</span>.
+          </h1>
+          <p class="hero__lead">
+            Traemos mercancía al detal y al mayor desde <strong>Miami, Panamá y China</strong> hasta tu puerta en Venezuela. Tecnología, respaldo eléctrico, hogar y repuestos automotrices con gestión aduanal incluida.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#catalogo">Explorar catálogo</a>
+            <a class="btn btn--secondary" href="#calculadora">Calcular envío ahora</a>
+          </div>
+
+          <dl class="hero__metrics">
+            <div class="metric">
+              <dt>Tránsito Aéreo</dt>
+              <dd>5 – 7 días</dd>
+            </div>
+            <div class="metric">
+              <dt>Tránsito Marítimo</dt>
+              <dd>18 – 24 días</dd>
+            </div>
+            <div class="metric">
+              <dt>Cobertura Nacional</dt>
+              <dd>+14 ciudades</dd>
+            </div>
+            <div class="metric">
+              <dt>Entregas Exitosas</dt>
+              <dd>99.4%</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__visual">
+          <figure class="hero__frame">
+            <img
+              src="./assets/hero-port.jpg"
+              alt="Terminal portuario marítimo con contenedores y grúas al atardecer en la costa venezolana"
+              width="800"
+              height="450"
+              loading="eager"
+            >
+            <figcaption class="hero__floating-card">
+              <span class="floating-card__label">Despacho Consolidado</span>
+              <strong class="floating-card__value">Miami &rarr; La Guaira / Maiquetía</strong>
+              <span class="floating-card__meta">Tarifas transparentes todo incluido</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Franja de métodos de pago y confianza -->
+    <section class="trust-strip" aria-label="Métodos de pago y rutas disponibles">
+      <div class="container trust-strip__inner">
+        <div class="trust-item">
+          <span class="trust-item__title">Almacenes propios</span>
+          <span class="trust-item__desc">Doral (Miami) &middot; Colón (Panamá) &middot; Boleíta (Caracas)</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-item__title">Nacionalización incluida</span>
+          <span class="trust-item__desc">Cero sorpresas en aduana al retirar tu carga</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-item__title">Pagos flexibles</span>
+          <span class="trust-item__desc">Zelle &middot; Binance USDT &middot; USD Efectivo &middot; Bs BCV</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo de Importación -->
+    <section class="section" id="catalogo" aria-labelledby="catalogo-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Catálogo Seleccionado 2026</p>
+            <h2 id="catalogo-title" class="section-title">Productos de alta demanda listos para importar</h2>
+            <p class="section-subtitle">
+              Precios referenciales en USD. Agrega artículos a tu lista para generar una cotización personalizada con entrega en tu ciudad.
+            </p>
+          </div>
+        </div>
+
+        <!-- Controles de filtrado -->
+        <div class="catalog-controls" role="region" aria-label="Filtros del catálogo">
+          <div class="filter-pills" id="category-filters" role="group" aria-label="Filtrar por categoría">
+            <button type="button" class="filter-pill is-active" data-category="all">Todos</button>
+            <button type="button" class="filter-pill" data-category="energia">Tecnología y Energía</button>
+            <button type="button" class="filter-pill" data-category="hogar">Hogar y Cocina</button>
+            <button type="button" class="filter-pill" data-category="automotriz">Repuestos Automotrices</button>
+            <button type="button" class="filter-pill" data-category="mayorista">Lotes Mayoristas</button>
+          </div>
+
+          <div class="catalog-search-sort">
+            <label class="sr-only" for="catalog-search">Buscar producto en catálogo</label>
+            <input
+              type="search"
+              id="catalog-search"
+              class="input-control"
+              placeholder="Buscar (ej. solar, router, frenos)..."
+              maxlength="60"
+              autocomplete="off"
+            >
+
+            <label class="sr-only" for="catalog-sort">Ordenar catálogo</label>
+            <select id="catalog-sort" class="input-control select-control">
+              <option value="featured">Destacados</option>
+              <option value="price-asc">Precio: menor a mayor</option>
+              <option value="price-desc">Precio: mayor a menor</option>
+              <option value="stock">Disponible en Caracas</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="catalog-status" id="catalog-status" aria-live="polite"></p>
+        <div class="product-grid" id="product-grid"></div>
+      </div>
+    </section>
+
+    <!-- Calculadora de Envíos e Importación -->
+    <section class="section section--tinted" id="calculadora" aria-labelledby="calculadora-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Simulador Transparente</p>
+          <h2 id="calculadora-title" class="section-title">Calculadora de envío Aéreo y Marítimo</h2>
+          <p class="section-subtitle">
+            Estima el costo de traer tu caja o mercancía comercial desde nuestros hubs hacia cualquier ciudad principal de Venezuela.
+          </p>
+        </div>
+
+        <div class="calc-layout">
+          <form class="calc-card" id="shipping-calculator-form" novalidate>
+            <div class="form-row form-row--two">
+              <div class="field-group">
+                <label class="field-label" for="calc-origin">Origen de compra</label>
+                <select id="calc-origin" class="input-control select-control" required>
+                  <option value="miami">Miami, EE. UU. (Hub Doral)</option>
+                  <option value="panama">Panamá (Zona Libre de Colón)</option>
+                  <option value="china">China (Shenzhen / Yiwu)</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="calc-mode">Modalidad de transporte</label>
+                <select id="calc-mode" class="input-control select-control" required>
+                  <option value="aereo">Aéreo Express (5 – 7 días hábiles)</option>
+                  <option value="maritimo">Marítimo Consolidado (18 – 24 días)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row form-row--two">
+              <div class="field-group">
+                <label class="field-label" for="calc-city">Destino en Venezuela</label>
+                <select id="calc-city" class="input-control select-control" required>
+                  <option value="caracas">Caracas (Retiro Boleíta / Delivery)</option>
+                  <option value="valencia">Valencia / Maracay</option>
+                  <option value="maracaibo">Maracaibo</option>
+                  <option value="barquisimeto">Barquisimeto</option>
+                  <option value="lecheria">Puerto La Cruz / Lechería</option>
+                  <option value="margarita">Isla de Margarita</option>
+                  <option value="orientocc">San Cristóbal / Puerto Ordaz</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="calc-category">Tipo de mercancía</label>
+                <select id="calc-category" class="input-control select-control" required>
+                  <option value="general">Hogar, Ropa y Carga General</option>
+                  <option value="tech">Electrónica, Laptops y Energía Solar</option>
+                  <option value="auto">Repuestos Automotrices</option>
+                  <option value="wholesale">Mercancía Comercial / Mayorista</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row form-row--three">
+              <div class="field-group">
+                <label class="field-label" for="calc-weight">Peso real (lb)</label>
+                <input
+                  type="number"
+                  id="calc-weight"
+                  class="input-control"
+                  value="12"
+                  min="1"
+                  max="5000"
+                  step="0.5"
+                  required
+                >
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="calc-volume">Volumen (pies³ / ft³)</label>
+                <input
+                  type="number"
+                  id="calc-volume"
+                  class="input-control"
+                  value="2.5"
+                  min="0.2"
+                  max="500"
+                  step="0.1"
+                  required
+                >
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="calc-value">Valor FOB (USD)</label>
+                <input
+                  type="number"
+                  id="calc-value"
+                  class="input-control"
+                  value="350"
+                  min="1"
+                  max="100000"
+                  step="1"
+                  required
+                >
+              </div>
+            </div>
+
+            <div class="field-checkbox">
+              <input type="checkbox" id="calc-insurance" checked>
+              <label for="calc-insurance">Incluir seguro contra pérdida total (+3% del valor FOB, mínimo $5)</label>
+            </div>
+
+            <p class="form-error" id="calc-error" role="alert" aria-live="polite"></p>
+
+            <div class="calc-actions">
+              <button type="submit" class="btn btn--primary">Actualizar estimado</button>
+              <button type="button" class="btn btn--outline" id="add-calc-to-quote">
+                Agregar este flete a mi cotización
+              </button>
+            </div>
+          </form>
+
+          <aside class="calc-result" aria-live="polite" aria-label="Desglose de flete estimado">
+            <div class="calc-result__header">
+              <span class="calc-result__badge" id="res-mode-badge">Aéreo Express</span>
+              <span class="calc-result__eta" id="res-eta">5 – 7 días hábiles</span>
+            </div>
+
+            <div class="calc-result__total-box">
+              <span class="calc-result__label">Total estimado puerta a puerta</span>
+              <strong class="calc-result__total" id="res-total">$0.00</strong>
+            </div>
+
+            <dl class="calc-breakdown">
+              <div class="calc-breakdown__row">
+                <dt>Flete internacional (<span id="res-basis">Peso facturable</span>)</dt>
+                <dd id="res-freight">$0.00</dd>
+              </div>
+              <div class="calc-breakdown__row">
+                <dt>Gestión aduanal y manejo</dt>
+                <dd id="res-customs">$0.00</dd>
+              </div>
+              <div class="calc-breakdown__row">
+                <dt>Traslado nacional (<span id="res-city-label">Caracas</span>)</dt>
+                <dd id="res-domestic">$0.00</dd>
+              </div>
+              <div class="calc-breakdown__row">
+                <dt>Seguro de carga</dt>
+                <dd id="res-insurance">$0.00</dd>
+              </div>
+            </dl>
+
+            <p class="calc-result__note" id="res-note">
+              Estimado referencial sujeto a medición física en almacén. No aplica para materiales peligrosos o restringidos.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cómo Funciona / Servicios -->
+    <section class="section" id="servicios" aria-labelledby="servicios-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Proceso Integral</p>
+          <h2 id="servicios-title" class="section-title">¿Cómo funciona nuestra importadora?</h2>
+          <p class="section-subtitle">
+            Tanto si compras un artículo personal en Amazon como si traes contenedores o paletas comerciales para tu negocio en Venezuela.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-card__num">01</span>
+            <h3 class="step-card__title">Elige o compra</h3>
+            <p class="step-card__body">
+              Selecciona productos de nuestro catálogo directo o envíanos tus enlaces de Amazon, eBay, Alibaba o proveedores en Panamá para comprarlos por ti.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-card__num">02</span>
+            <h3 class="step-card__title">Recepción y consolidación</h3>
+            <p class="step-card__body">
+              Recibimos tus paquetes en nuestros almacenes de Doral (Miami) o Zona Libre de Colón. Reempacamos y consolidamos gratis para reducir volumen.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-card__num">03</span>
+            <h3 class="step-card__title">Despacho y aduana</h3>
+            <p class="step-card__body">
+              Embarcamos vía aérea o marítima con seguimiento por guía. Gestionamos toda la nacionalización en La Guaira, Puerto Cabello o Maiquetía.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-card__num">04</span>
+            <h3 class="step-card__title">Entrega en Venezuela</h3>
+            <p class="step-card__body">
+              Retira en nuestra sede de Boleíta (Caracas) o recibe con delivery coordinado en Valencia, Maracay, Maracaibo, Barquisimeto, Oriente y más.
+            </p>
+          </article>
+        </div>
+
+        <!-- Modalidades B2B y Personal Shopper -->
+        <div class="services-banner">
+          <div class="services-banner__item">
+            <h3>Servicio Personal Shopper</h3>
+            <p>¿No tienes tarjeta internacional o Zelle corporativo? Pagas en Venezuela y nosotros realizamos la compra en EE. UU. o China con factura verificada.</p>
+          </div>
+          <div class="services-banner__item">
+            <h3>Carga Comercial Mayorista</h3>
+            <p>Asesoría en códigos arancelarios, consolidación LCL, inspección de proveedores en China y tarifas preferenciales por volumen para comercios.</p>
+          </div>
+          <div class="services-banner__item">
+            <h3>Reempaque Inteligente</h3>
+            <p>Eliminamos cajas sobredimensionadas de tiendas online y protegemos equipos frágiles con espuma y fleje de alta resistencia antes de embarcar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rastreo de Envíos (Simulador Demostrativo) -->
+    <section class="section section--navy" id="rastreo" aria-labelledby="rastreo-title">
+      <div class="container">
+        <div class="tracking-grid">
+          <div class="tracking-intro">
+            <p class="section-eyebrow section-eyebrow--light">Seguimiento en Línea (Demo)</p>
+            <h2 id="rastreo-title" class="section-title section-title--light">Rastrea tu guía de importación</h2>
+            <p class="tracking-lead">
+              Consulta el estatus de tus despachos desde almacén de origen hasta entrega final. Prueba con cualquiera de estas guías demostrativas:
+            </p>
+            <div class="tracking-samples" role="group" aria-label="Guías de ejemplo">
+              <button type="button" class="sample-chip" data-track="AVL-2026-8841">AVL-2026-8841</button>
+              <button type="button" class="sample-chip" data-track="AVL-2026-4120">AVL-2026-4120</button>
+              <button type="button" class="sample-chip" data-track="AVL-2026-9055">AVL-2026-9055</button>
+            </div>
+          </div>
+
+          <div class="tracking-panel">
+            <form class="tracking-form" id="tracking-form" novalidate>
+              <label class="sr-only" for="tracking-input">Número de guía</label>
+              <input
+                type="text"
+                id="tracking-input"
+                class="input-control tracking-input"
+                placeholder="Ej: AVL-2026-8841"
+                value="AVL-2026-8841"
+                maxlength="20"
+                autocomplete="off"
+              >
+              <button type="submit" class="btn btn--primary">Consultar guía</button>
+            </form>
+
+            <div class="tracking-result" id="tracking-result" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas Frecuentes -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container container--narrow">
+        <div class="section-header section-header--centered">
+          <p class="section-eyebrow">Resolvemos tus dudas</p>
+          <h2 id="faq-title" class="section-title">Preguntas frecuentes sobre importaciones</h2>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-item__question">¿Cuál es el mínimo de envío aéreo y marítimo?</summary>
+            <div class="faq-item__answer">
+              <p>Para envíos aéreos el mínimo facturable es de 3 libras (lb). Para envíos marítimos consolidados el mínimo es de 1 pie cúbico (ft³). Puedes consolidar múltiples compras de distintas tiendas sin costo adicional de bodega por hasta 21 días.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__question">¿El precio calculado ya incluye impuestos y nacionalización en Venezuela?</summary>
+            <div class="faq-item__answer">
+              <p>Sí, en nuestra modalidad puerta a puerta la tarifa incluye flete internacional, gestión aduanal estándar y entrega en oficina de destino. Mercancía comercial de alto volumen o con permisos especiales (sanitarios/telecomunicaciones) se cotiza con desglose arancelario previo.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__question">¿Qué artículos están restringidos o prohibidos?</summary>
+            <div class="faq-item__answer">
+              <p>No transportamos armas, municiones, explosivos, aerosoles presurizados, dinero en efectivo, productos perecederos sin cadena de frío ni sustancias ilícitas. Baterías de litio de alta capacidad (como estaciones de energía) viajan exclusivamente por vía marítima bajo embalaje certificado.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__question">¿Qué métodos de pago aceptan?</summary>
+            <div class="faq-item__answer">
+              <p>Aceptamos Zelle, transferencias ACH en EE. UU., Binance Pay (USDT), Banesco Panamá, efectivo en divisas en nuestras oficinas de Caracas y Valencia, y Bolívares a tasa oficial BCV del día.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <strong class="footer-brand__name">Ávila Importaciones</strong>
+        <p class="footer-brand__desc">
+          Puente logístico confiable entre EE. UU., Panamá, China y Venezuela. Importación al detal, casillero y carga comercial con respaldo real.
+        </p>
+        <p class="footer-demo-note">
+          Sitio web estático demostrativo de catálogo e importadora en Venezuela.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-col__title">Hub Caracas (Sede Principal)</h3>
+        <ul class="footer-list">
+          <li>Av. Principal de Boleíta Sur, Galpón 14, Caracas</li>
+          <li>Lun – Vie: 8:30 AM a 5:00 PM</li>
+          <li>Sábados: 9:00 AM a 1:00 PM</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-col__title">Hub Miami (Recepción USA)</h3>
+        <ul class="footer-list">
+          <li>NW 84th Ave, Suite 210, Doral, FL 33166</li>
+          <li>Lun – Vie: 9:00 AM a 5:30 PM EST</li>
+          <li>Consolidación gratuita hasta 21 días</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-col__title">Navegación</h3>
+        <ul class="footer-list">
+          <li><a href="#catalogo">Catálogo de productos</a></li>
+          <li><a href="#calculadora">Calculadora de envíos</a></li>
+          <li><a href="#servicios">Cómo funciona</a></li>
+          <li><a href="#rastreo">Rastreo de guías</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="footer-year">2026</span> Ávila Importaciones C.A. &mdash; Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Drawer Lateral de Cotización -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside
+    class="quote-drawer"
+    id="quote-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawer-title"
+    hidden
+  >
+    <div class="quote-drawer__header">
+      <h2 id="drawer-title">Tu Solicitud de Cotización</h2>
+      <button type="button" class="icon-btn" id="close-quote-drawer" aria-label="Cerrar panel de cotización">
+        &times;
+      </button>
+    </div>
+
+    <div class="quote-drawer__body">
+      <div id="quote-items-container" class="quote-items"></div>
+
+      <div class="quote-summary" id="quote-summary-box" hidden>
+        <div class="quote-summary__row">
+          <span>Subtotal referencial estimado:</span>
+          <strong id="quote-subtotal">$0.00</strong>
+        </div>
+      </div>
+
+      <form class="quote-form" id="quote-request-form" novalidate>
+        <h3 class="quote-form__title">Datos para generar resumen</h3>
+        <div class="field-group">
+          <label class="field-label" for="req-name">Nombre o empresa</label>
+          <input type="text" id="req-name" class="input-control" placeholder="Ej: Comercial Los Ruices C.A." maxlength="80" required>
+        </div>
+
+        <div class="form-row form-row--two">
+          <div class="field-group">
+            <label class="field-label" for="req-phone">WhatsApp / Teléfono</label>
+            <input type="tel" id="req-phone" class="input-control" placeholder="+58 412 0000000" maxlength="22" required>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="req-city">Ciudad en Venezuela</label>
+            <select id="req-city" class="input-control select-control" required>
+              <option value="Caracas">Caracas</option>
+              <option value="Valencia">Valencia</option>
+              <option value="Maracay">Maracay</option>
+              <option value="Maracaibo">Maracaibo</option>
+              <option value="Barquisimeto">Barquisimeto</option>
+              <option value="Lechería / PLC">Lechería / PLC</option>
+              <option value="Margarita">Margarita</option>
+              <option value="Otra ciudad">Otra ciudad</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="req-notes">Notas o enlaces adicionales (opcional)</label>
+          <textarea id="req-notes" class="input-control textarea-control" rows="2" maxlength="300" placeholder="Ej: Requiere envío marítimo o factura fiscal..."></textarea>
+        </div>
+
+        <p class="form-error" id="quote-form-error" role="alert" aria-live="polite"></p>
+
+        <button type="submit" class="btn btn--primary btn--full">Generar comprobante de cotización</button>
+      </form>
+    </div>
+  </aside>
+
+  <!-- Modal de Resumen Generado (reemplaza alert() de forma segura) -->
+  <div class="modal-backdrop" id="receipt-modal" role="dialog" aria-modal="true" aria-labelledby="receipt-title" hidden>
+    <div class="modal-card">
+      <div class="modal-card__header">
+        <h2 id="receipt-title">Cotización generada</h2>
+        <button type="button" class="icon-btn" id="close-receipt-modal" aria-label="Cerrar ventana">&times;</button>
+      </div>
+      <p class="modal-card__subtitle">
+        Copia este resumen o descárgalo en texto para enviarlo a tu asesor de importaciones.
+      </p>
+      <pre class="receipt-preview" id="receipt-preview"></pre>
+      <div class="modal-card__actions">
+        <button type="button" class="btn btn--primary" id="copy-receipt-btn">Copiar resumen</button>
+        <button type="button" class="btn btn--outline" id="download-receipt-btn">Descargar .txt</button>
+      </div>
+      <p class="modal-feedback" id="receipt-feedback" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <!-- Notificación Toast accesible -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
